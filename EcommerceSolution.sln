@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce.API", "Ecommerce.API\Ecommerce.API.csproj", "{E8997A42-1868-4DEA-9D2B-8E84F98A9A66}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce.Core", "Ecommerce.Core\Ecommerce.Core.csproj", "{CD84DA95-6E5E-41F1-8487-76EBF90F4DF4}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Ecommerce.Client", "Ecommerce.Client", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Ecommerce.Client\.editorconfig = Ecommerce.Client\.editorconfig
+		Ecommerce.Client\.gitignore = Ecommerce.Client\.gitignore
+		Ecommerce.Client\angular.json = Ecommerce.Client\angular.json
+		Ecommerce.Client\package-lock.json = Ecommerce.Client\package-lock.json
+		Ecommerce.Client\package.json = Ecommerce.Client\package.json
+		Ecommerce.Client\README.md = Ecommerce.Client\README.md
+		Ecommerce.Client\tsconfig.app.json = Ecommerce.Client\tsconfig.app.json
+		Ecommerce.Client\tsconfig.json = Ecommerce.Client\tsconfig.json
+		Ecommerce.Client\tsconfig.spec.json = Ecommerce.Client\tsconfig.spec.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E8997A42-1868-4DEA-9D2B-8E84F98A9A66}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E8997A42-1868-4DEA-9D2B-8E84F98A9A66}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E8997A42-1868-4DEA-9D2B-8E84F98A9A66}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E8997A42-1868-4DEA-9D2B-8E84F98A9A66}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CD84DA95-6E5E-41F1-8487-76EBF90F4DF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD84DA95-6E5E-41F1-8487-76EBF90F4DF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD84DA95-6E5E-41F1-8487-76EBF90F4DF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD84DA95-6E5E-41F1-8487-76EBF90F4DF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8F014606-5159-4664-88D0-4ECE1B6003E9}
+	EndGlobalSection
+EndGlobal
