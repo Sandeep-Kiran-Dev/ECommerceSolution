@@ -1,5 +1,6 @@
 ﻿using Azure.Core.Extensions;
 using Ecommerce.API.DTOs;
+using Ecommerce.API.Services;
 using Microsoft.AspNetCore.Http;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
@@ -12,10 +13,12 @@ namespace Ecommerce.API.Controllers
     {
         private readonly UserManager<IdentityUser> _userManager;
         private readonly SignInManager<IdentityUser> _signInManager;
-        public AuthController(UserManager<IdentityUser> userManager, SignInManager<IdentityUser> signInManager)
+        private readonly JwtService _jwtService;
+        public AuthController(UserManager<IdentityUser> userManager, SignInManager<IdentityUser> signInManager, JwtService jwtService)
         {
             _userManager = userManager;
             _signInManager = signInManager;
+            _jwtService = jwtService;
         }
 
         [HttpPost("register")]
@@ -39,10 +42,12 @@ namespace Ecommerce.API.Controllers
         public async Task<IActionResult> Login([FromBody]LoginDto model)
         {
             var result = await _signInManager.PasswordSignInAsync(model.Email, model.Password, false, lockoutOnFailure: false);
-            if(result.Succeeded)
+            if (result.Succeeded)
             {
                 //JWT Token logic will go here later
-                return Ok(new { Message = "Login Successful" });
+                var user = await _userManager.FindByEmailAsync(model.Email);
+                var token = _jwtService.GenerateJwt(user);
+                return Ok(new {token});
             }
             else if(result.IsLockedOut)
             {
